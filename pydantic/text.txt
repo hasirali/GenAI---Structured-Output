@@ -1,0 +1,7 @@
+
+
+TypedDict: A simple way to tell Python, "This dictionary should have these specific keys and types," but it doesn't actually stop the code from running if the data is wrong.
+
+Pydantic: A powerful tool that checks and enforces your data; if the data doesn't match your rules, Pydantic throws an error and stops the mistake immediately. [Validatyion, checks to yeh se karna]
+use pyndantic while working with API
+
